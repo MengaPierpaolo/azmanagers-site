@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AZ Managers Stock Radar · Sales and inventory alerts for Amazon sellers</title>
+<meta name="description" content="AZ Managers Stock Radar gives the Amazon sellers managed by The AZ Managers LLC a daily sales summary, a report across European marketplaces and early warnings before a variant runs out of stock.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><img src="logo.svg" alt="" width="36" height="36"><span>AZ Managers <b>Stock Radar</b></span></a>
+    <nav aria-label="Main">
+      <a href="#features">Features</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact">Contact</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero wrap">
+  <div class="pitch">
+    <h1>Know which variants will run out before they do.</h1>
+    <p class="lede">Stock Radar is the reporting app The AZ Managers LLC provides to the Amazon sellers it manages. Every morning it shows what sold yesterday, which variants are gaining speed, and how many days of stock each one has left in each European marketplace.</p>
+    <p><a class="btn" href="#contact">Ask for access</a> <a class="link" href="#how">How it works</a></p>
+  </div>
+  <figure class="radar" aria-label="Example of the stock coverage panel">
+    <figcaption>Days of stock left <span>lead time 30 days</span></figcaption>
+    <ol>
+      <li><span class="v">Thermal bottle 750 ml, black <em>DE</em></span><span class="track"><i class="crit" style="width:14%"></i><u style="left:33%"></u></span><b>12</b></li>
+      <li><span class="v">Fleece blanket, burgundy <em>IT</em></span><span class="track"><i class="warn" style="width:39%"></i><u style="left:33%"></u></span><b>35</b></li>
+      <li><span class="v">Kitchen knife set, matte black <em>FR</em></span><span class="track"><i class="warn" style="width:46%"></i><u style="left:33%"></u></span><b>41</b></li>
+      <li><span class="v">Trekking backpack 28 L, navy <em>ES</em></span><span class="track"><i class="ok" style="width:72%"></i><u style="left:33%"></u></span><b>65</b></li>
+      <li><span class="v">LED desk lamp, white <em>IT</em></span><span class="track"><i class="ok" style="width:88%"></i><u style="left:33%"></u></span><b>79</b></li>
+    </ol>
+    <p class="cap">Sample data. The black mark is the supplier lead time: a bar that stops short of it means an order placed today would arrive after the stock runs out.</p>
+  </figure>
+</section>
+
+<section id="features" class="band">
+  <div class="wrap">
+    <h2>What Stock Radar does</h2>
+    <dl class="features">
+      <div><dt>Daily sales summary</dt><dd>Units and revenue from the previous day, compared with the 7-day average, plus the variants that sold most and the ones growing fastest week over week.</dd></div>
+      <div><dt>Report across marketplaces</dt><dd>One view of Italy, Germany, France and Spain: units, revenue, each country's share and its trend, so the seller sees where demand is moving.</dd></div>
+      <div><dt>Stock-out alerts</dt><dd>For every variant and marketplace, the available FBA stock is divided by a weighted sales rate (60% last 7 days, 40% last 30 days) to estimate the days left. Variants are flagged as critical when that is shorter than the supplier lead time, and as reorder-soon when the margin is under 14 days.</dd></div>
+      <div><dt>Reorder dates</dt><dd>Each alert shows the latest date to place a replenishment order, and units already on their way to Amazon warehouses are shown next to the stock on hand.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="how" class="wrap how">
+  <h2>How it works</h2>
+  <ol class="steps">
+    <li><h3>The seller authorizes the app</h3><p>From their own Seller Central account, the seller grants Stock Radar read access through Amazon's authorization flow. They can revoke it at any time from Seller Central.</p></li>
+    <li><h3>Data is updated every morning</h3><p>Stock Radar reads the previous day's sales by product and the current FBA inventory through the Amazon Selling Partner API. The first connection loads the last 30 days.</p></li>
+    <li><h3>The seller checks one page</h3><p>Each seller signs in to a private dashboard and sees only their own data. Our account managers use the same view to plan replenishment with them.</p></li>
+  </ol>
+  <p class="note">Stock Radar only reads data. It never changes listings, prices, orders or inventory, and it does not access buyers' personal information such as names, addresses or phone numbers.</p>
+</section>
+
+<section id="pricing" class="band">
+  <div class="wrap price">
+    <div>
+      <h2>Pricing</h2>
+      <p>Stock Radar is included at no extra cost for sellers with an active account management agreement with The AZ Managers LLC. It is not sold as a standalone subscription.</p>
+    </div>
+    <div class="tag" aria-label="Price">
+      <strong>€0</strong>
+      <span>for managed clients, as part of the agency's account management service</span>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="wrap contact">
+  <h2>Contact</h2>
+  <p>For access, questions about your data or a request to delete it, write to us. We reply within two business days.</p>
+  <p class="mail"><a href="mailto:pierpaolo.menga@gmail.com">pierpaolo.menga@gmail.com</a></p>
+  <p class="muted">The AZ Managers LLC, Sheridan, Wyoming, United States</p>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p><a href="privacy.html">Privacy policy</a> · <a href="#contact">Contact</a></p>
+    <p class="muted">© 2026 The AZ Managers LLC. Amazon and Seller Central are trademarks of Amazon.com, Inc. or its affiliates. Stock Radar is an independent product of The AZ Managers LLC and is not endorsed by or affiliated with Amazon.</p>
+  </div>
+</footer>
+</body>
+</html>

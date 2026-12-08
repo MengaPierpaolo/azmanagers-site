@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="AZ Managers Stock Radar logo">
+  <rect width="64" height="64" rx="14" fill="#123047"/>
+  <circle cx="32" cy="34" r="20" fill="none" stroke="#5fb3a6" stroke-width="2.5" opacity=".45"/>
+  <circle cx="32" cy="34" r="12" fill="none" stroke="#5fb3a6" stroke-width="2.5" opacity=".7"/>
+  <path d="M32 34 L46.1 19.9 A20 20 0 0 1 52 34 Z" fill="#5fb3a6" opacity=".35"/>
+  <line x1="32" y1="34" x2="46.1" y2="19.9" stroke="#e9f4f2" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="32" cy="34" r="3.2" fill="#e9f4f2"/>
+  <circle cx="22" cy="24" r="3.4" fill="#f2a33a"/>
+</svg>
