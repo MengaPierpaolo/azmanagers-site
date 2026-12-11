@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
 <title>AZ Managers Apps · Software for Amazon sellers</title>
-<meta name="description" content="AZ Managers Apps is the software suite of The AZ Managers LLC: Stock Radar for sales and stock-out alerts, and Care Desk for Amazon customer care, provided to the Amazon sellers the agency manages.">
+<meta name="description" content="AZ Managers Apps are the applications The AZ Managers LLC builds for the Amazon sellers it manages: Stock Radar for sales and stock-out alerts, and Care Desk for customer care.">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="site.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to main content</a>
 <header class="top">
   <div class="wrap bar">
     <a class="brand" href="index.html"><img src="logo.svg" alt="" width="36" height="36"><span>AZ Managers <b>Apps</b></span></a>
@@ -25,102 +25,109 @@
   </div>
 </header>
 
-<main>
-<section class="hero wrap">
-  <h1>Software we build for the Amazon sellers we manage.</h1>
-  <p class="lede">The AZ Managers LLC is an Amazon account management agency. We build our own applications on the Amazon Selling Partner API so our clients can see their numbers clearly, keep stock available and answer customers on time across the European marketplaces.</p>
-  <p><a class="btn" href="#apps">See the apps</a><a class="btn btn-2" href="#contact">Ask for access</a></p>
-  <div class="facts">
-    <span><i></i>Amazon.it, .de, .fr, .es and other EU marketplaces</span>
-    <span><i></i>Sellers authorize access from Seller Central and can revoke it anytime</span>
-    <span><i></i>No sale or sharing of seller data</span>
-  </div>
+<main id="main">
+<section class="hero wrap" aria-labelledby="hero-title">
+  <h1 id="hero-title">Software we build for the Amazon sellers we manage.</h1>
+  <p class="lede">The AZ Managers LLC is an Amazon account management agency. We are building our own applications on the Amazon Selling Partner API to help our clients follow their sales, avoid running out of stock and answer their customers on time.</p>
+  <p><a class="btn" href="#apps">See the apps</a><a class="btn btn-2" href="#contact">Contact us</a></p>
+  <ul class="facts" aria-label="Key facts">
+    <li><i aria-hidden="true"></i>Built for Amazon.it, Amazon.de, Amazon.fr and Amazon.es</li>
+    <li><i aria-hidden="true"></i>Sellers authorize access from Seller Central and can revoke it at any time</li>
+    <li><i aria-hidden="true"></i>We do not sell or share seller data</li>
+  </ul>
 </section>
 
-<section id="apps" class="apps">
+<section id="apps" class="apps" aria-labelledby="apps-title">
   <div class="wrap">
-    <h2>Our applications</h2>
-    <p>Each app is offered to sellers with an account management agreement with The AZ Managers LLC.</p>
+    <h2 id="apps-title">Our applications</h2>
+    <p>Our apps are offered only to sellers with an account management agreement with The AZ Managers LLC.</p>
 
-    <article class="app" id="stock-radar">
+    <article class="app" id="stock-radar" aria-labelledby="sr-title">
       <div>
-        <div class="app-h"><h3>Stock Radar</h3><span class="tag">Available</span></div>
-        <p class="sub">Daily sales summary and early warnings before a variant runs out of stock.</p>
+        <div class="app-h"><h3 id="sr-title">Stock Radar</h3><span class="tag">Pilot</span></div>
+        <p class="sub">Daily sales summary and early warnings before a product variant runs out of stock.</p>
+        <p class="planned">What it does</p>
         <ul class="feat">
           <li><b>Daily sales summary:</b> units and revenue of the previous day, best sellers and the fastest-growing variants.</li>
           <li><b>Marketplace report:</b> units, revenue, share and trend for Italy, Germany, France and Spain.</li>
-          <li><b>Stock-out alerts:</b> days of FBA stock left for every variant, compared with the supplier lead time, with the latest date to reorder.</li>
+          <li><b>Stock-out alerts:</b> estimated days of FBA stock left for every variant, compared with the supplier lead time, with the latest date to reorder.</li>
         </ul>
-        <p class="data">Reads sales and traffic reports and FBA inventory. Read-only: it never changes listings, prices, orders or inventory.</p>
+        <p class="data">Stock Radar runs today with sample data. It will read live sales reports and FBA inventory only after Amazon approves our developer registration and a seller authorizes it. It only reads data: it never changes listings, prices, orders or inventory.</p>
       </div>
-      <figure class="shot" aria-label="Example of the Stock Radar coverage panel" style="margin:0">
-        <div class="cap">Days of stock left <span>lead time 30 days</span></div>
-        <ol>
-          <li><span>Thermal bottle 750 ml, black · DE</span><span class="trk"><i class="c" style="width:14%"></i><u style="left:33%"></u></span><b>12</b></li>
-          <li><span>Fleece blanket, burgundy · IT</span><span class="trk"><i class="w" style="width:39%"></i><u style="left:33%"></u></span><b>35</b></li>
-          <li><span>Knife set, matte black · FR</span><span class="trk"><i class="w" style="width:46%"></i><u style="left:33%"></u></span><b>41</b></li>
-          <li><span>Backpack 28 L, navy · ES</span><span class="trk"><i class="o" style="width:72%"></i><u style="left:33%"></u></span><b>65</b></li>
+      <figure class="shot" style="margin:0">
+        <div class="cap" aria-hidden="true">Days of stock left <span>lead time 30 days</span></div>
+        <ol aria-label="Example: days of stock left for four products">
+          <li><span>Thermal bottle 750 ml, black, Germany</span><span class="trk" aria-hidden="true"><i class="c" style="width:14%"></i><u style="left:33%"></u></span><b><span class="sr-only">Days left: </span>12</b></li>
+          <li><span>Fleece blanket, burgundy, Italy</span><span class="trk" aria-hidden="true"><i class="w" style="width:39%"></i><u style="left:33%"></u></span><b><span class="sr-only">Days left: </span>35</b></li>
+          <li><span>Knife set, matte black, France</span><span class="trk" aria-hidden="true"><i class="w" style="width:46%"></i><u style="left:33%"></u></span><b><span class="sr-only">Days left: </span>41</b></li>
+          <li><span>Backpack 28 L, navy, Spain</span><span class="trk" aria-hidden="true"><i class="o" style="width:72%"></i><u style="left:33%"></u></span><b><span class="sr-only">Days left: </span>65</b></li>
         </ol>
+        <figcaption class="sample">Illustration with sample data, not real products or sellers.</figcaption>
       </figure>
     </article>
 
-    <article class="app" id="care-desk">
+    <article class="app" id="care-desk" aria-labelledby="cd-title">
       <div>
-        <div class="app-h"><h3>Care Desk</h3><span class="tag dev">In development</span></div>
-        <p class="sub">One inbox for Amazon customer care, with the order context beside every message.</p>
+        <div class="app-h"><h3 id="cd-title">Care Desk</h3><span class="tag dev">In development</span></div>
+        <p class="sub">An inbox for Amazon customer care, with the order details beside every message.</p>
+        <p class="planned">Planned features</p>
         <ul class="feat">
-          <li><b>Unified inbox:</b> buyer messages from all of the seller's marketplaces in one list, sorted by the time left to answer.</li>
-          <li><b>Order context:</b> order status, items and shipment tracking shown next to each message, so questions like "where is my order?" are answered in seconds.</li>
-          <li><b>Suggested replies:</b> a draft answer in the buyer's language that a person reviews, edits and approves. Nothing is sent automatically.</li>
-          <li><b>Response time alerts:</b> warnings before a message passes Amazon's 24-hour response window.</li>
+          <li><b>One inbox:</b> buyer messages from the seller's marketplaces in one list, sorted by the time left to answer.</li>
+          <li><b>Order details:</b> order status, items and shipment tracking shown next to each message.</li>
+          <li><b>Suggested replies:</b> a draft answer that a person reviews, edits and approves. Nothing is sent automatically.</li>
+          <li><b>Reminders:</b> a warning before a message reaches Amazon's 24-hour response window.</li>
         </ul>
-        <p class="data">Uses order and shipment data and the seller's buyer messages only to support the seller's own customers. Buyer data is used solely to answer that buyer and is deleted when no longer needed.</p>
+        <p class="data">Care Desk is not available yet. Buyer information will be used only to answer that buyer's request on behalf of the seller.</p>
       </div>
-      <figure class="shot" aria-label="Example of the Care Desk inbox" style="margin:0">
-        <div class="cap">Order 405-•••-2291 <span>answer within 6 h</span></div>
-        <div class="chips"><span class="chip">Amazon.de</span><span class="chip">Shipped · in transit</span><span class="chip a">Delivery question</span></div>
-        <div class="msg"><small>Buyer message</small>Hello, my parcel was supposed to arrive yesterday. Can you tell me where it is?</div>
-        <div class="msg ai"><small>Suggested reply · German · needs approval</small>Hallo, Ihr Paket ist unterwegs und wird laut Sendungsverfolgung morgen zugestellt. Hier ist der Link zur Sendungsverfolgung …</div>
-        <div class="acts"><span>Approve and send</span><span>Edit</span></div>
+      <figure class="shot" style="margin:0">
+        <div aria-label="Example of a Care Desk conversation" role="group">
+          <div class="cap">Order 405-•••-2291 <span>answer within 6 hours</span></div>
+          <div class="chips"><span class="chip">Amazon.de</span><span class="chip">Shipped, in transit</span><span class="chip a">Delivery question</span></div>
+          <div class="msg"><small>Buyer message</small>Hello, my parcel was supposed to arrive yesterday. Can you tell me where it is?</div>
+          <div class="msg ai" lang="de"><small lang="en">Suggested reply in German, waiting for approval</small>Hallo, Ihr Paket ist unterwegs und wird laut Sendungsverfolgung morgen zugestellt.</div>
+          <div class="acts" aria-hidden="true"><span>Approve and send</span><span>Edit reply</span></div>
+        </div>
+        <figcaption class="sample">Design preview with an invented conversation.</figcaption>
       </figure>
     </article>
   </div>
 </section>
 
-<section id="how" class="how wrap">
-  <h2>How it works</h2>
+<section id="how" class="how wrap" aria-labelledby="how-title">
+  <h2 id="how-title">How it works</h2>
   <ol class="steps">
-    <li><h3>The seller authorizes</h3><p>From their own Seller Central account, the seller authorizes our app through Amazon's authorization flow and chooses which data it can access. Access can be revoked at any time.</p></li>
-    <li><h3>We read only what the app needs</h3><p>Each app requests the minimum data for its features through the Amazon Selling Partner API and stores it encrypted.</p></li>
+    <li><h3>The seller authorizes the app</h3><p>From their own Seller Central account, the seller authorizes our app through Amazon's authorization flow. They can revoke access at any time in Seller Central.</p></li>
+    <li><h3>We read only what the app needs</h3><p>Each app requests only the data its features use. Data travels over encrypted connections, and authorization tokens are stored encrypted.</p></li>
     <li><h3>The seller signs in</h3><p>Each seller has a private, password-protected dashboard and sees only their own data. Our account managers use the same view to work with them.</p></li>
   </ol>
-  <p class="note">Our apps do not sell, rent or share Amazon data with third parties, do not use it for advertising and do not combine one seller's data with another's. See the <a href="privacy.html">privacy policy</a> for details.</p>
+  <p class="note">We do not sell, rent or share Amazon data with third parties, we do not use it for advertising and we do not combine one seller's data with another's. Read the <a href="privacy.html">privacy policy</a> for details.</p>
 </section>
 
-<section id="pricing" class="price">
+<section id="pricing" class="price" aria-labelledby="price-title">
   <div class="wrap pg">
     <div>
-      <h2>Pricing</h2>
-      <p>Our apps are included at no extra cost for sellers with an active account management agreement with The AZ Managers LLC. They are not sold as standalone subscriptions.</p>
+      <h2 id="price-title">Pricing</h2>
+      <p>Our apps are included at no extra cost for sellers with an active account management agreement with The AZ Managers LLC. They are not sold as separate subscriptions.</p>
     </div>
-    <div class="ptag" aria-label="Price">
+    <div class="ptag">
       <strong>€0</strong>
-      <span>for managed clients, as part of the agency's account management service</span>
+      <span>extra for managed clients, as part of the agency's account management service</span>
     </div>
   </div>
 </section>
 
-<section id="contact" class="contact">
+<section id="contact" class="contact" aria-labelledby="contact-title">
   <div class="wrap cg">
     <div>
-      <h2>Contact</h2>
-      <p>For access to an app, questions about your data or a request to delete it, write to us. We reply within two business days.</p>
+      <h2 id="contact-title">Contact</h2>
+      <p>For access to an app, questions about your data or a request to delete it, write to us by email.</p>
       <p class="mail"><a href="mailto:pierpaolo.menga@gmail.com">pierpaolo.menga@gmail.com</a></p>
     </div>
     <div>
-      <h3>Company</h3>
+      <h3>Company details</h3>
       <address>The AZ Managers LLC<br>1309 Coffeen Avenue, Suite 1200<br>Sheridan, WY 82801<br>United States</address>
-      <p style="margin-top:16px"><a href="https://azmanagers.com">azmanagers.com</a></p>
+      <p class="legal">Limited liability company registered in the State of Wyoming, United States.</p>
+      <p><a href="https://azmanagers.com">azmanagers.com</a></p>
     </div>
   </div>
 </section>
@@ -129,7 +136,7 @@
 <footer class="foot">
   <div class="wrap">
     <p><a href="privacy.html">Privacy policy</a> · <a href="#contact">Contact</a></p>
-    <p class="muted">© 2026 The AZ Managers LLC. Amazon and Seller Central are trademarks of Amazon.com, Inc. or its affiliates. AZ Managers Apps are independent products of The AZ Managers LLC and are not endorsed by or affiliated with Amazon.</p>
+    <p class="muted">© 2026 The AZ Managers LLC, 1309 Coffeen Avenue, Suite 1200, Sheridan, WY 82801, United States. Amazon, Amazon.it, Amazon.de, Amazon.fr, Amazon.es and Seller Central are trademarks of Amazon.com, Inc. or its affiliates, used here only to describe compatibility. AZ Managers Apps are independent products of The AZ Managers LLC and are not endorsed by, sponsored by or affiliated with Amazon. Typeface: Schibsted Grotesk, <a href="fonts/OFL.txt">SIL Open Font License</a>.</p>
   </div>
 </footer>
 </body>

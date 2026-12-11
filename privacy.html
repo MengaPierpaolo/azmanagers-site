@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
 <title>Privacy policy · AZ Managers Apps</title>
-<meta name="description" content="How the applications of The AZ Managers LLC collect, use, store, protect, share and delete data.">
+<meta name="description" content="How The AZ Managers LLC collects, uses, stores, protects, shares and deletes data in its applications and on this website.">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="site.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to main content</a>
 <header class="top">
   <div class="wrap bar">
     <a class="brand" href="index.html"><img src="logo.svg" alt="" width="36" height="36"><span>AZ Managers <b>Apps</b></span></a>
@@ -25,85 +25,91 @@
   </div>
 </header>
 
-<main class="wrap doc">
+<main id="main" class="wrap doc">
   <h1>Privacy policy</h1>
   <p class="muted">Effective date: December 11, 2026</p>
 
-  <p>This policy explains how The AZ Managers LLC ("we", "us") handles data in the applications we provide to Amazon sellers who use our account management services ("AZ Managers Apps"): Stock Radar and Care Desk. It also covers this website.</p>
+  <p>This policy explains how The AZ Managers LLC ("we", "us") handles personal data and Amazon data in the applications we provide to Amazon sellers who use our account management services ("AZ Managers Apps": Stock Radar and Care Desk) and on this website.</p>
 
-  <h2>Who is responsible</h2>
-  <p>The AZ Managers LLC, 1309 Coffeen Avenue, Suite 1200, Sheridan, WY 82801, United States, is responsible for the processing described here. Contact: <a href="mailto:pierpaolo.menga@gmail.com">pierpaolo.menga@gmail.com</a>.</p>
+  <h2>Who we are and our role</h2>
+  <p>The AZ Managers LLC, 1309 Coffeen Avenue, Suite 1200, Sheridan, WY 82801, United States. Contact: <a href="mailto:pierpaolo.menga@gmail.com">pierpaolo.menga@gmail.com</a>.</p>
+  <ul>
+    <li>For the accounts of people who sign in to our apps, we decide how the data is used (we are the controller).</li>
+    <li>For the data we read from a seller's Amazon account, including any buyer information in Care Desk, we act on behalf of that seller and under our agreement with them (we are a processor). The seller remains responsible for the data of their own customers.</li>
+  </ul>
 
   <h2>What data we collect</h2>
   <h3>All apps</h3>
   <div class="tw"><table>
-    <thead><tr><th>Data</th><th>Source</th><th>Why</th></tr></thead>
+    <caption class="sr-only">Data collected by all apps</caption>
+    <thead><tr><th scope="col">Data</th><th scope="col">Source</th><th scope="col">Why</th></tr></thead>
     <tbody>
-      <tr><td>Authorization token for the seller's account</td><td>Amazon authorization flow</td><td>Reading data on the seller's behalf</td></tr>
-      <tr><td>Dashboard users' name, email address and password (stored only as a salted hash)</td><td>The seller or us, when the account is created</td><td>Signing in and keeping each seller's data private</td></tr>
-      <tr><td>A sign-in cookie</td><td>Set when a user signs in</td><td>Keeping the user signed in for up to 7 days</td></tr>
+      <tr><td>Authorization token for the seller's Amazon account</td><td>Amazon authorization flow</td><td>Reading data on the seller's behalf</td></tr>
+      <tr><td>Name, email address and password of dashboard users (the password is stored only as a salted hash)</td><td>The seller, or us when we create the account</td><td>Signing in and keeping each seller's data private</td></tr>
+      <tr><td>A sign-in cookie</td><td>Set when a user signs in</td><td>Keeping the user signed in for up to 7 days. It is strictly necessary for the service.</td></tr>
     </tbody>
   </table></div>
   <h3>Stock Radar</h3>
   <div class="tw"><table>
-    <thead><tr><th>Data</th><th>Source</th><th>Why</th></tr></thead>
+    <caption class="sr-only">Data collected by Stock Radar</caption>
+    <thead><tr><th scope="col">Data</th><th scope="col">Source</th><th scope="col">Why</th></tr></thead>
     <tbody>
       <tr><td>Units ordered and sales amount per product (ASIN), per day and marketplace</td><td>Amazon Selling Partner API</td><td>Daily summary, trends and marketplace report</td></tr>
-      <tr><td>FBA inventory per product: available and inbound quantities; product names</td><td>Amazon Selling Partner API</td><td>Days-of-stock estimates and reorder alerts</td></tr>
+      <tr><td>FBA inventory per product: available and inbound quantities, product names</td><td>Amazon Selling Partner API</td><td>Days-of-stock estimates and reorder alerts</td></tr>
     </tbody>
   </table></div>
   <p>Stock Radar does not access buyers' personal information.</p>
-  <h3>Care Desk (in development)</h3>
+  <h3>Care Desk (in development, not yet available)</h3>
   <div class="tw"><table>
-    <thead><tr><th>Data</th><th>Source</th><th>Why</th></tr></thead>
+    <caption class="sr-only">Data Care Desk will collect</caption>
+    <thead><tr><th scope="col">Data</th><th scope="col">Source</th><th scope="col">Why</th></tr></thead>
     <tbody>
-      <tr><td>Order details: order ID, date, items, order status and shipment tracking</td><td>Amazon Selling Partner API</td><td>Showing the order context next to a buyer's message</td></tr>
-      <tr><td>Buyer messages sent to the seller and the seller's replies</td><td>Amazon Buyer-Seller Messaging, for the seller's own account</td><td>Answering the buyer on the seller's behalf</td></tr>
+      <tr><td>Order details: order ID, date, items, order status and shipment tracking</td><td>Amazon Selling Partner API</td><td>Showing the order details next to a buyer's message</td></tr>
+      <tr><td>Messages from buyers to the seller and the seller's replies</td><td>Amazon Buyer-Seller Messaging, for the seller's own account</td><td>Answering the buyer on the seller's behalf</td></tr>
     </tbody>
   </table></div>
-  <p>Care Desk does not request buyers' shipping addresses, phone numbers or payment information. Buyer information is used only to answer that buyer's request and is never used for marketing.</p>
-  <p>We do not use advertising or analytics trackers in any app.</p>
+  <p>Care Desk is designed not to request buyers' shipping addresses, phone numbers or payment information. Buyer information will be used only to answer that buyer's request and never for marketing.</p>
 
-  <h2>How we use data</h2>
+  <h2>Why we use data and on what legal basis</h2>
   <ul>
-    <li>Only to provide the features described above to the seller who authorized the app, and to let our account managers work with that seller.</li>
-    <li>We do not sell, rent or share data, use it for advertising, or combine one seller's data with another's.</li>
-    <li>We use Amazon data only as allowed by Amazon's Acceptable Use Policy and Data Protection Policy.</li>
-    <li>In Care Desk, the text of a buyer message may be processed by an AI model provider to generate a suggested reply. A person reviews every reply before it is sent. The provider acts only on our instructions, does not use the data to train its models, and will be named in this policy before Care Desk is released.</li>
+    <li>To provide the app features to the seller who authorized the app, under our agreement with that seller (performance of a contract).</li>
+    <li>To keep our services secure and to prevent misuse (our legitimate interest in operating a secure service).</li>
+    <li>To meet legal obligations, where they apply.</li>
   </ul>
+  <p>We do not sell, rent or share data, use it for advertising, combine one seller's data with another's, or make automated decisions that have legal or similarly significant effects on people. We use Amazon data only as allowed by Amazon's Acceptable Use Policy and Data Protection Policy.</p>
+  <p>Before Care Desk is released, this policy will name any provider used to draft suggested replies with AI and the terms under which it processes message text. A person will review every reply before it is sent.</p>
 
-  <h2>Where data is stored</h2>
+  <h2>Who processes data for us</h2>
   <ul>
-    <li>Applications run on Render (Render Services, Inc.) in its Frankfurt, Germany region.</li>
-    <li>Databases are hosted by Neon (Neon, Inc.) on Amazon Web Services in the London, United Kingdom region.</li>
-    <li>These providers act as our processors and only store and run the services for us.</li>
+    <li><b>Render Services, Inc.</b> runs our applications in its Frankfurt, Germany region.</li>
+    <li><b>Neon, Inc.</b> hosts our databases on Amazon Web Services in the London, United Kingdom region.</li>
   </ul>
+  <p>These providers act only on our instructions. We do not share data with any other third party unless required by law.</p>
+
+  <h2>International transfers</h2>
+  <p>We are a United States company and our providers are United States companies, so personal data from the European Union may be accessed from outside the EU. Where this happens, we rely on the safeguards required by law, such as the European Commission's Standard Contractual Clauses included in our providers' data processing terms.</p>
 
   <h2>How we protect data</h2>
   <ul>
-    <li>All traffic to our apps and between our apps and their databases is encrypted with TLS (HTTPS).</li>
-    <li>Authorization tokens are encrypted before being stored. Passwords are stored only as salted hashes.</li>
+    <li>Traffic to our apps, and between our apps and their databases, is encrypted with TLS.</li>
+    <li>Authorization tokens are encrypted before they are stored. Passwords are stored only as salted hashes.</li>
     <li>Each seller can see only their own data. Administrative access is limited to The AZ Managers LLC staff who manage that seller's account.</li>
-    <li>Access to hosting and database consoles is restricted to authorized staff and protected by multi-factor authentication.</li>
-    <li>We follow an incident response plan. If a security incident affects Amazon data, we notify Amazon at security@amazon.com within 24 hours of detection and inform the affected sellers.</li>
+    <li>If a security incident affects personal data or Amazon data, we will inform the affected sellers without undue delay and notify Amazon at security@amazon.com within 24 hours of detection.</li>
   </ul>
 
-  <h2>Who we share data with</h2>
-  <p>Only with the service providers listed above, which process data on our behalf. We do not share it with any other third party unless required by law.</p>
-
-  <h2>How long we keep data and how to delete it</h2>
+  <h2>How long we keep data</h2>
   <ul>
     <li>Sales and inventory data are kept while the seller uses the app.</li>
-    <li>Buyer messages and order details in Care Desk are kept no longer than needed to handle the request, and at most 30 days after the conversation is closed.</li>
-    <li>A seller can revoke our access at any time in Seller Central, in the list of authorized apps and services.</li>
+    <li>In Care Desk, buyer messages and order details will be kept only as long as needed to handle the request, and at most 30 days after the conversation is closed.</li>
+    <li>A seller can revoke our access at any time in Seller Central, in the list of authorized apps.</li>
     <li>When access is revoked, the management agreement ends, or the seller asks us by email, we delete that seller's data, authorization tokens and dashboard accounts within 30 days.</li>
   </ul>
 
   <h2>Your rights</h2>
-  <p>Depending on where you are, for example in the European Union under the GDPR, you may have the right to access, correct, delete or export your data, and to object to or restrict its processing. Write to the email above to exercise these rights. You can also complain to your local data protection authority.</p>
+  <p>Depending on where you are, for example in the European Union or the United Kingdom, you may have the right to access, correct, delete or export your personal data, and to object to or restrict its processing. Write to the email address above to exercise these rights. You can also complain to the data protection authority where you live or work. If your data was shared with us by a seller, we will also forward your request to that seller where needed.</p>
 
   <h2>This website</h2>
-  <p>This website has no sign-in, no forms and no tracking cookies. It loads its typeface from Google Fonts, which receives your IP address when the page loads.</p>
+  <p>This website has no sign-in, no forms, no cookies and no analytics. It loads no resources from other websites. Our hosting provider records technical access logs, such as IP address, time and page requested, to operate and protect the service.</p>
 
   <h2>Changes</h2>
   <p>If we change this policy, we will update the effective date above and inform the sellers who use our apps.</p>
@@ -112,7 +118,7 @@
 <footer class="foot">
   <div class="wrap">
     <p><a href="index.html">Home</a> · <a href="index.html#contact">Contact</a></p>
-    <p class="muted">© 2026 The AZ Managers LLC. Amazon and Seller Central are trademarks of Amazon.com, Inc. or its affiliates. AZ Managers Apps are independent products of The AZ Managers LLC and are not endorsed by or affiliated with Amazon.</p>
+    <p class="muted">© 2026 The AZ Managers LLC, 1309 Coffeen Avenue, Suite 1200, Sheridan, WY 82801, United States. Amazon and Seller Central are trademarks of Amazon.com, Inc. or its affiliates. AZ Managers Apps are independent products of The AZ Managers LLC and are not endorsed by, sponsored by or affiliated with Amazon.</p>
   </div>
 </footer>
 </body>
