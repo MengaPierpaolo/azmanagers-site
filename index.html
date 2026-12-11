@@ -3,8 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AZ Managers Stock Radar · Sales and inventory alerts for Amazon sellers</title>
-<meta name="description" content="AZ Managers Stock Radar gives the Amazon sellers managed by The AZ Managers LLC a daily sales summary, a report across European marketplaces and early warnings before a variant runs out of stock.">
+<meta name="color-scheme" content="light">
+<title>AZ Managers Apps · Software for Amazon sellers</title>
+<meta name="description" content="AZ Managers Apps is the software suite of The AZ Managers LLC: Stock Radar for sales and stock-out alerts, and Care Desk for Amazon customer care, provided to the Amazon sellers the agency manages.">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -13,9 +14,10 @@
 <body>
 <header class="top">
   <div class="wrap bar">
-    <a class="brand" href="index.html"><img src="logo.svg" alt="" width="36" height="36"><span>AZ Managers <b>Stock Radar</b></span></a>
+    <a class="brand" href="index.html"><img src="logo.svg" alt="" width="36" height="36"><span>AZ Managers <b>Apps</b></span></a>
     <nav aria-label="Main">
-      <a href="#features">Features</a>
+      <a href="#apps">Apps</a>
+      <a href="#how">How it works</a>
       <a href="#pricing">Pricing</a>
       <a href="#contact">Contact</a>
       <a href="privacy.html">Privacy</a>
@@ -25,71 +27,109 @@
 
 <main>
 <section class="hero wrap">
-  <div class="pitch">
-    <h1>Know which variants will run out before they do.</h1>
-    <p class="lede">Stock Radar is the reporting app The AZ Managers LLC provides to the Amazon sellers it manages. Every morning it shows what sold yesterday, which variants are gaining speed, and how many days of stock each one has left in each European marketplace.</p>
-    <p><a class="btn" href="#contact">Ask for access</a> <a class="link" href="#how">How it works</a></p>
+  <h1>Software we build for the Amazon sellers we manage.</h1>
+  <p class="lede">The AZ Managers LLC is an Amazon account management agency. We build our own applications on the Amazon Selling Partner API so our clients can see their numbers clearly, keep stock available and answer customers on time across the European marketplaces.</p>
+  <p><a class="btn" href="#apps">See the apps</a><a class="btn btn-2" href="#contact">Ask for access</a></p>
+  <div class="facts">
+    <span><i></i>Amazon.it, .de, .fr, .es and other EU marketplaces</span>
+    <span><i></i>Sellers authorize access from Seller Central and can revoke it anytime</span>
+    <span><i></i>No sale or sharing of seller data</span>
   </div>
-  <figure class="radar" aria-label="Example of the stock coverage panel">
-    <figcaption>Days of stock left <span>lead time 30 days</span></figcaption>
-    <ol>
-      <li><span class="v">Thermal bottle 750 ml, black <em>DE</em></span><span class="track"><i class="crit" style="width:14%"></i><u style="left:33%"></u></span><b>12</b></li>
-      <li><span class="v">Fleece blanket, burgundy <em>IT</em></span><span class="track"><i class="warn" style="width:39%"></i><u style="left:33%"></u></span><b>35</b></li>
-      <li><span class="v">Kitchen knife set, matte black <em>FR</em></span><span class="track"><i class="warn" style="width:46%"></i><u style="left:33%"></u></span><b>41</b></li>
-      <li><span class="v">Trekking backpack 28 L, navy <em>ES</em></span><span class="track"><i class="ok" style="width:72%"></i><u style="left:33%"></u></span><b>65</b></li>
-      <li><span class="v">LED desk lamp, white <em>IT</em></span><span class="track"><i class="ok" style="width:88%"></i><u style="left:33%"></u></span><b>79</b></li>
-    </ol>
-    <p class="cap">Sample data. The black mark is the supplier lead time: a bar that stops short of it means an order placed today would arrive after the stock runs out.</p>
-  </figure>
 </section>
 
-<section id="features" class="band">
+<section id="apps" class="apps">
   <div class="wrap">
-    <h2>What Stock Radar does</h2>
-    <dl class="features">
-      <div><dt>Daily sales summary</dt><dd>Units and revenue from the previous day, compared with the 7-day average, plus the variants that sold most and the ones growing fastest week over week.</dd></div>
-      <div><dt>Report across marketplaces</dt><dd>One view of Italy, Germany, France and Spain: units, revenue, each country's share and its trend, so the seller sees where demand is moving.</dd></div>
-      <div><dt>Stock-out alerts</dt><dd>For every variant and marketplace, the available FBA stock is divided by a weighted sales rate (60% last 7 days, 40% last 30 days) to estimate the days left. Variants are flagged as critical when that is shorter than the supplier lead time, and as reorder-soon when the margin is under 14 days.</dd></div>
-      <div><dt>Reorder dates</dt><dd>Each alert shows the latest date to place a replenishment order, and units already on their way to Amazon warehouses are shown next to the stock on hand.</dd></div>
-    </dl>
+    <h2>Our applications</h2>
+    <p>Each app is offered to sellers with an account management agreement with The AZ Managers LLC.</p>
+
+    <article class="app" id="stock-radar">
+      <div>
+        <div class="app-h"><h3>Stock Radar</h3><span class="tag">Available</span></div>
+        <p class="sub">Daily sales summary and early warnings before a variant runs out of stock.</p>
+        <ul class="feat">
+          <li><b>Daily sales summary:</b> units and revenue of the previous day, best sellers and the fastest-growing variants.</li>
+          <li><b>Marketplace report:</b> units, revenue, share and trend for Italy, Germany, France and Spain.</li>
+          <li><b>Stock-out alerts:</b> days of FBA stock left for every variant, compared with the supplier lead time, with the latest date to reorder.</li>
+        </ul>
+        <p class="data">Reads sales and traffic reports and FBA inventory. Read-only: it never changes listings, prices, orders or inventory.</p>
+      </div>
+      <figure class="shot" aria-label="Example of the Stock Radar coverage panel" style="margin:0">
+        <div class="cap">Days of stock left <span>lead time 30 days</span></div>
+        <ol>
+          <li><span>Thermal bottle 750 ml, black · DE</span><span class="trk"><i class="c" style="width:14%"></i><u style="left:33%"></u></span><b>12</b></li>
+          <li><span>Fleece blanket, burgundy · IT</span><span class="trk"><i class="w" style="width:39%"></i><u style="left:33%"></u></span><b>35</b></li>
+          <li><span>Knife set, matte black · FR</span><span class="trk"><i class="w" style="width:46%"></i><u style="left:33%"></u></span><b>41</b></li>
+          <li><span>Backpack 28 L, navy · ES</span><span class="trk"><i class="o" style="width:72%"></i><u style="left:33%"></u></span><b>65</b></li>
+        </ol>
+      </figure>
+    </article>
+
+    <article class="app" id="care-desk">
+      <div>
+        <div class="app-h"><h3>Care Desk</h3><span class="tag dev">In development</span></div>
+        <p class="sub">One inbox for Amazon customer care, with the order context beside every message.</p>
+        <ul class="feat">
+          <li><b>Unified inbox:</b> buyer messages from all of the seller's marketplaces in one list, sorted by the time left to answer.</li>
+          <li><b>Order context:</b> order status, items and shipment tracking shown next to each message, so questions like "where is my order?" are answered in seconds.</li>
+          <li><b>Suggested replies:</b> a draft answer in the buyer's language that a person reviews, edits and approves. Nothing is sent automatically.</li>
+          <li><b>Response time alerts:</b> warnings before a message passes Amazon's 24-hour response window.</li>
+        </ul>
+        <p class="data">Uses order and shipment data and the seller's buyer messages only to support the seller's own customers. Buyer data is used solely to answer that buyer and is deleted when no longer needed.</p>
+      </div>
+      <figure class="shot" aria-label="Example of the Care Desk inbox" style="margin:0">
+        <div class="cap">Order 405-•••-2291 <span>answer within 6 h</span></div>
+        <div class="chips"><span class="chip">Amazon.de</span><span class="chip">Shipped · in transit</span><span class="chip a">Delivery question</span></div>
+        <div class="msg"><small>Buyer message</small>Hello, my parcel was supposed to arrive yesterday. Can you tell me where it is?</div>
+        <div class="msg ai"><small>Suggested reply · German · needs approval</small>Hallo, Ihr Paket ist unterwegs und wird laut Sendungsverfolgung morgen zugestellt. Hier ist der Link zur Sendungsverfolgung …</div>
+        <div class="acts"><span>Approve and send</span><span>Edit</span></div>
+      </figure>
+    </article>
   </div>
 </section>
 
-<section id="how" class="wrap how">
+<section id="how" class="how wrap">
   <h2>How it works</h2>
   <ol class="steps">
-    <li><h3>The seller authorizes the app</h3><p>From their own Seller Central account, the seller grants Stock Radar read access through Amazon's authorization flow. They can revoke it at any time from Seller Central.</p></li>
-    <li><h3>Data is updated every morning</h3><p>Stock Radar reads the previous day's sales by product and the current FBA inventory through the Amazon Selling Partner API. The first connection loads the last 30 days.</p></li>
-    <li><h3>The seller checks one page</h3><p>Each seller signs in to a private dashboard and sees only their own data. Our account managers use the same view to plan replenishment with them.</p></li>
+    <li><h3>The seller authorizes</h3><p>From their own Seller Central account, the seller authorizes our app through Amazon's authorization flow and chooses which data it can access. Access can be revoked at any time.</p></li>
+    <li><h3>We read only what the app needs</h3><p>Each app requests the minimum data for its features through the Amazon Selling Partner API and stores it encrypted.</p></li>
+    <li><h3>The seller signs in</h3><p>Each seller has a private, password-protected dashboard and sees only their own data. Our account managers use the same view to work with them.</p></li>
   </ol>
-  <p class="note">Stock Radar only reads data. It never changes listings, prices, orders or inventory, and it does not access buyers' personal information such as names, addresses or phone numbers.</p>
+  <p class="note">Our apps do not sell, rent or share Amazon data with third parties, do not use it for advertising and do not combine one seller's data with another's. See the <a href="privacy.html">privacy policy</a> for details.</p>
 </section>
 
-<section id="pricing" class="band">
-  <div class="wrap price">
+<section id="pricing" class="price">
+  <div class="wrap pg">
     <div>
       <h2>Pricing</h2>
-      <p>Stock Radar is included at no extra cost for sellers with an active account management agreement with The AZ Managers LLC. It is not sold as a standalone subscription.</p>
+      <p>Our apps are included at no extra cost for sellers with an active account management agreement with The AZ Managers LLC. They are not sold as standalone subscriptions.</p>
     </div>
-    <div class="tag" aria-label="Price">
+    <div class="ptag" aria-label="Price">
       <strong>€0</strong>
       <span>for managed clients, as part of the agency's account management service</span>
     </div>
   </div>
 </section>
 
-<section id="contact" class="wrap contact">
-  <h2>Contact</h2>
-  <p>For access, questions about your data or a request to delete it, write to us. We reply within two business days.</p>
-  <p class="mail"><a href="mailto:pierpaolo.menga@gmail.com">pierpaolo.menga@gmail.com</a></p>
-  <address class="muted">The AZ Managers LLC<br>1309 Coffeen Avenue, Suite 1200<br>Sheridan, WY 82801, United States</address>
+<section id="contact" class="contact">
+  <div class="wrap cg">
+    <div>
+      <h2>Contact</h2>
+      <p>For access to an app, questions about your data or a request to delete it, write to us. We reply within two business days.</p>
+      <p class="mail"><a href="mailto:pierpaolo.menga@gmail.com">pierpaolo.menga@gmail.com</a></p>
+    </div>
+    <div>
+      <h3>Company</h3>
+      <address>The AZ Managers LLC<br>1309 Coffeen Avenue, Suite 1200<br>Sheridan, WY 82801<br>United States</address>
+      <p style="margin-top:16px"><a href="https://azmanagers.com">azmanagers.com</a></p>
+    </div>
+  </div>
 </section>
 </main>
 
 <footer class="foot">
   <div class="wrap">
     <p><a href="privacy.html">Privacy policy</a> · <a href="#contact">Contact</a></p>
-    <p class="muted">© 2026 The AZ Managers LLC. Amazon and Seller Central are trademarks of Amazon.com, Inc. or its affiliates. Stock Radar is an independent product of The AZ Managers LLC and is not endorsed by or affiliated with Amazon.</p>
+    <p class="muted">© 2026 The AZ Managers LLC. Amazon and Seller Central are trademarks of Amazon.com, Inc. or its affiliates. AZ Managers Apps are independent products of The AZ Managers LLC and are not endorsed by or affiliated with Amazon.</p>
   </div>
 </footer>
 </body>
